@@ -81,7 +81,7 @@ services:
       - redis-net
 
   app:
-    build: ./app
+    build: app
     container_name: gamehub-app
     ports:
       - "8080:8080"
